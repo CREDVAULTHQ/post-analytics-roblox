@@ -4,7 +4,9 @@ CredVault Post Analytics is a hosted analytics service for developers and busine
 
 ## Install in Roblox Studio
 
-Import `PostAnalytics.rbxmx`, then place its `PostAnalytics` ModuleScript in `ServerScriptService` or another server-only container. Enable **Allow HTTP Requests** in the experience's security settings.
+Download the [Post Analytics Roblox SDK 0.1.1](https://github.com/CREDVAULTHQ/post-analytics-roblox/releases/download/v0.1.1/post-analytics-roblox-0.1.1.zip) and open `PostAnalytics.rbxmx` in Roblox Studio. Place the imported `PostAnalytics` ModuleScript in `ServerScriptService` or another server-only container. Enable **Allow HTTP Requests** in the experience's security settings.
+
+The archive contains only the SDK module, this README, and the license. The module source is also available as `src/PostAnalytics.luau`.
 
 ## Capture an event
 

@@ -1,15 +1,11 @@
-<?xml version="1.0" encoding="utf-8"?>
 <roblox version="4">
-  <Item class="Model" referent="RBX0">
+  <External>null</External>
+  <External>null</External>
+  <Item class="ModuleScript" referent="RBX0">
     <Properties>
       <string name="Name">PostAnalytics</string>
-      <bool name="Archivable">true</bool>
-    </Properties>
-    <Item class="ModuleScript" referent="RBX1">
-      <Properties>
-        <string name="Name">PostAnalytics</string>
-        <bool name="Disabled">false</bool>
-        <ProtectedString name="Source"><![CDATA[-- Server-side Luau module. Requires HttpService HTTP requests enabled for the experience.
+      <bool name="Disabled">false</bool>
+      <ProtectedString name="Source"><![CDATA[-- Server-side Luau module. Requires HttpService HTTP requests enabled for the experience.
 local HttpService = game:GetService("HttpService")
 
 local PostAnalytics = {}
@@ -26,7 +22,7 @@ function PostAnalytics:capture(eventName: string, distinctId: string, properties
 	assert(eventName ~= "" and distinctId ~= "", "Event and distinct ID are required")
 	local eventProperties = properties or {}
 	eventProperties["$lib"] = "post-analytics-roblox"
-	eventProperties["$lib_version"] = "0.1.0"
+	eventProperties["$lib_version"] = "0.1.1"
 	return HttpService:RequestAsync({
 		Url = self.host .. "/i/v0/e/",
 		Method = "POST",
@@ -49,7 +45,6 @@ function PostAnalytics:optIn() self.optedOut = false end
 
 return PostAnalytics
 ]]></ProtectedString>
-      </Properties>
-    </Item>
+    </Properties>
   </Item>
 </roblox>

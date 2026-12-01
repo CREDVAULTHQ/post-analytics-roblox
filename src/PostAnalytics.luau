@@ -15,7 +15,7 @@ function PostAnalytics:capture(eventName: string, distinctId: string, properties
 	assert(eventName ~= "" and distinctId ~= "", "Event and distinct ID are required")
 	local eventProperties = properties or {}
 	eventProperties["$lib"] = "post-analytics-roblox"
-	eventProperties["$lib_version"] = "0.1.0"
+	eventProperties["$lib_version"] = "0.1.1"
 	return HttpService:RequestAsync({
 		Url = self.host .. "/i/v0/e/",
 		Method = "POST",
